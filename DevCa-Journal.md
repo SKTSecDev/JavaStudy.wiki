@@ -1,4 +1,4 @@
-#개요
+# 개요
  - 개발 역량 확보의 시행착오를 기록함으로써 참여자들에게 노하우 정보와 간접 경험을 제공하고자 합니다. 
  - 페이지 제목의 약어 : DevCa Journal(Development Capability Journal)
 
