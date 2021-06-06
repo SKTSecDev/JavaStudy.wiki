@@ -8,3 +8,13 @@
  - 개념 : 클래스들의 구분 
  - 용도 : 라이브러리간의 구분(고유성)
  - 표현 : 도메인 부여 방식( 예 : com.skt. --> 도메인 역순)
+ - 사용 : import 패키지명 ( import java.util.*, import java.sql.*, import static java.lang.System.out)
+# JVM
+ - 역할 : 기계어 번역 + 실행
+ - 메모리 영역 : Stack, code, data, heap 
+# static
+ - 기능 : class 로딩시에 메모리에 로딩 
+ - 메모리 영역 : data영역 
+# OOP, OOAD
+ - OOP : 프래그래밍
+ - OOAD : 설계
