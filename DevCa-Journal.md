@@ -4,3 +4,7 @@
  - 작성 툴 : Github Wiki(markdown) // 참고 : <a href="https://gist.github.com/ihoneymon/652be052a0727ad59601" rel="noopener">markdown 사용법 참조</a>
 # 개발 IDE 
  - Java 개발 : 일반적으로 [IntelliJ](https://www.jetbrains.com/ko-kr/idea/download/download-thanks.html?platform=windows&code=IIC) 를 많이 사용
+# 자바에서 Package
+ - 개념 : 클래스들의 구분 
+ - 용도 : 라이브러리간의 구분(고유성)
+ - 표현 : 도메인 부여 방식( 예 : com.skt. --> 도메인 역순)
