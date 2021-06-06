@@ -18,3 +18,7 @@
 # OOP, OOAD
  - OOP : 프래그래밍
  - OOAD : 설계
+# 클래스 구성요소 
+ - 필드(field)
+ - 생성자(constructor)
+ - 메소드(method)
