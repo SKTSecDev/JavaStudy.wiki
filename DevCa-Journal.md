@@ -31,7 +31,7 @@ ___
  - 메소드(method)
 
 # Markdown 
- - 개념 : plan text로 설명서 등 쉽게 작성 가능한 마크업 언어 
+ - 개념 : plain text로 설명서 등 쉽게 작성 가능한 마크업 언어 
  - 사용법 영상(6분) [youtube](https://www.youtube.com/watch?v=kMEb_BzyUqk)
  - 사용법 : [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
  - 샘플 : [heading, paragraph, list, bold/italic, table, image, code, task lists](https://github.com/dream-ellie/markdown)
