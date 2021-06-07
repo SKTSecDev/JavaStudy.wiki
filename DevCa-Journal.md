@@ -39,7 +39,7 @@ ___
 # Github
  - IntelliJ에서 연결하기
    - 
-   - local에서 만든 프로젝트를 github로 push하기 
+   - local PC에서 만든 프로젝트를 github로 push하기 
 
       <img src="https://user-images.githubusercontent.com/61168313/120950711-47d8d280-c782-11eb-86bd-dc105f4aa2a9.PNG" width="800">
 
