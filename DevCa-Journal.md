@@ -41,7 +41,9 @@ ___
    - 
    - local에서 만든 프로젝트를 github로 push하기 
 
-      `git$ git remote add origin URL`
+      ```git
+         $ git remote add origin URL
+      ```
 
    
 
