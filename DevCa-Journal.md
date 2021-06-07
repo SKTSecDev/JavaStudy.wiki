@@ -45,7 +45,9 @@ ___
          $ git remote add origin URL
       ```
 
-![NewfromVersionControlSystem](./이미지 있는 폴더/이미지이름.형식)
+![NewfromVersionControlSystem](./C:/Users/SKTelecom/Pictures/newfromgithub.png)
 
+Users/SKTelecom
+file:///C:/Users/SKTelecom/Pictures/newfromgithub.png
 
 [맨 위로](#목차 )
