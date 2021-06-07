@@ -15,7 +15,6 @@ ___
 <img width="880" alt="logicalopr" src="https://user-images.githubusercontent.com/61168313/120980468-9baee000-c7b1-11eb-9a1a-38c64d36be87.png">
 
   - isSame1 : True(String pool 영역으로 동일한 공간) --> Flyweight pattern(중복이 있으면 한 곳에)
-
   - isSame2 : True(String pool 영역) 
   - isSame3 : False(String pool영역, Heap영역)
   - isSame4 : False(다른 공간)
