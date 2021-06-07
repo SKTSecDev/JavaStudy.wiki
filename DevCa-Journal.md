@@ -8,7 +8,7 @@ ___
 # 언어별 비교 
 <img width="880" alt="langcompare" src="https://user-images.githubusercontent.com/61168313/120980360-820d9880-c7b1-11eb-84f9-2ce7da7a3e15.png">
 
-# short circuit
+# Short circuit
 <img width="880" alt="shortcircuit" src="https://user-images.githubusercontent.com/61168313/120980580-b4b79100-c7b1-11eb-88ba-dfd948a140f0.png">
 
 # final 변수 
