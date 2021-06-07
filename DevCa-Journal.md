@@ -36,4 +36,4 @@ ___
  - 사용법 : [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
  - 샘플 : [heading, paragraph, list, bold/italic, table, image, code, task lists](https://github.com/dream-ellie/markdown)
 
-[맨위로](# Journal-개요)
+[맨 위로](#Journal-개요)
