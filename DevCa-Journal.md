@@ -44,7 +44,6 @@ ___
       ```git
          $ git remote add origin URL
       ```
-     ![image]file:///C:/Users/SKTelecom/Pictures/newfromgithub.png
-   file:///C:/Users/SKTelecom/Pictures/newfromgithub.png
+    
 
 [맨 위로](#목차 )
