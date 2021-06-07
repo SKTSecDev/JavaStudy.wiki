@@ -41,14 +41,14 @@ ___
    - 
    - local에서 만든 프로젝트를 github로 push하기 
 
-      ![shareongit]<img src="https://user-images.githubusercontent.com/61168313/120950711-47d8d280-c782-11eb-86bd-dc105f4aa2a9.PNG" width="800">
+      <img src="https://user-images.githubusercontent.com/61168313/120950711-47d8d280-c782-11eb-86bd-dc105f4aa2a9.PNG" width="800">
 
 
       ```git
          $ git remote add origin URL   
       ```
     - **New> Project from version control system**
-      ![newfromgithub](https://user-images.githubusercontent.com/61168313/120948850-13631780-c77e-11eb-9c7f-857a569c0b25.png)
+      <img src="https://user-images.githubusercontent.com/61168313/120948850-13631780-c77e-11eb-9c7f-857a569c0b25.png" width="800"
 
 
 [맨 위로](#목차 )
