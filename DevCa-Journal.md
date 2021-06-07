@@ -6,13 +6,13 @@
 [3. Markdown](#Markdown)
 ___
 # 언어별 비교 
-<img width="440" alt="langcompare" src="https://user-images.githubusercontent.com/61168313/120980360-820d9880-c7b1-11eb-84f9-2ce7da7a3e15.png">
+<img width="880" alt="langcompare" src="https://user-images.githubusercontent.com/61168313/120980360-820d9880-c7b1-11eb-84f9-2ce7da7a3e15.png">
 
 # short circuit
-<img width="440" alt="shortcircuit" src="https://user-images.githubusercontent.com/61168313/120980580-b4b79100-c7b1-11eb-88ba-dfd948a140f0.png">
+<img width="880" alt="shortcircuit" src="https://user-images.githubusercontent.com/61168313/120980580-b4b79100-c7b1-11eb-88ba-dfd948a140f0.png">
 
 # final 변수 
-<img width="440" alt="logicalopr" src="https://user-images.githubusercontent.com/61168313/120980468-9baee000-c7b1-11eb-9a1a-38c64d36be87.png">
+<img width="880" alt="logicalopr" src="https://user-images.githubusercontent.com/61168313/120980468-9baee000-c7b1-11eb-9a1a-38c64d36be87.png">
 
 
 
