@@ -40,6 +40,8 @@ ___
  - IntelliJ에서 연결하기
    - 
    - local에서 만든 프로젝트를 github로 push하기 
+      ![shareongit](https://user-images.githubusercontent.com/61168313/120950711-47d8d280-c782-11eb-86bd-dc105f4aa2a9.PNG)
+
 
       ```git
          $ git remote add origin URL   
