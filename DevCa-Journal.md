@@ -4,7 +4,7 @@
 [2. Markdown](#Markdown)
 ___
 
-# 개요
+# Journal 개요
  - 개발 역량 확보의 시행착오를 기록함으로써 참여자들에게 노하우 정보와 간접 경험을 제공하고자 합니다. 
  - 페이지 제목의 약어 : DevCa Journal(Development Capability Journal)
  - 작성 툴 : Github Wiki(markdown) // 참고 : <a href="https://gist.github.com/ihoneymon/652be052a0727ad59601" rel="noopener">markdown 사용법 참조</a>
