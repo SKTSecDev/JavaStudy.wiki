@@ -13,8 +13,11 @@ ___
 
 # final 변수 
 <img width="880" alt="logicalopr" src="https://user-images.githubusercontent.com/61168313/120980468-9baee000-c7b1-11eb-9a1a-38c64d36be87.png">
-
-
+  isSame1 : True
+  isSame2 : True
+  isSame3 : True
+  isSame4 : True
+  isSame5 : True
 
 # Markdown 
  - 개념 : plain text로 설명서 등 쉽게 작성 가능한 마크업 언어 
