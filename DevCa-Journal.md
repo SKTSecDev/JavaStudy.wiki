@@ -1,8 +1,34 @@
 # 목차 
 [1. Java](#자바-개요)
 
-[2. Markdown](#Markdown)
+[2. Github](#Github)
+
+[3. Markdown](#Markdown)
 ___
+
+
+
+# Markdown 
+ - 개념 : plain text로 설명서 등 쉽게 작성 가능한 마크업 언어 
+ - 사용법 영상(6분) [youtube](https://www.youtube.com/watch?v=kMEb_BzyUqk)
+ - 사용법 : [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
+ - 샘플 : [heading, paragraph, list, bold/italic, table, image, code, task lists](https://github.com/dream-ellie/markdown)
+
+# Github
+ - IntelliJ에서 연결하기
+   - 
+   - 1) local PC에서 만든 프로젝트를 github로 push하기 
+
+      <img src="https://user-images.githubusercontent.com/61168313/120950711-47d8d280-c782-11eb-86bd-dc105f4aa2a9.PNG" width="880">
+
+
+      ```git
+         $ git remote add origin URL   
+      ```
+    - 2) **New> Project from version control system**
+      <img src="https://user-images.githubusercontent.com/61168313/120948850-13631780-c77e-11eb-9c7f-857a569c0b25.png" width="880">
+
+
 
 # Journal 개요
  - 개발 역량 확보의 시행착오를 기록함으로써 참여자들에게 노하우 정보와 간접 경험을 제공하고자 합니다. 
@@ -29,26 +55,6 @@ ___
  - 필드(field)
  - 생성자(constructor)
  - 메소드(method)
-
-# Markdown 
- - 개념 : plain text로 설명서 등 쉽게 작성 가능한 마크업 언어 
- - 사용법 영상(6분) [youtube](https://www.youtube.com/watch?v=kMEb_BzyUqk)
- - 사용법 : [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
- - 샘플 : [heading, paragraph, list, bold/italic, table, image, code, task lists](https://github.com/dream-ellie/markdown)
-
-# Github
- - IntelliJ에서 연결하기
-   - 
-   - 1) local PC에서 만든 프로젝트를 github로 push하기 
-
-      <img src="https://user-images.githubusercontent.com/61168313/120950711-47d8d280-c782-11eb-86bd-dc105f4aa2a9.PNG" width="880">
-
-
-      ```git
-         $ git remote add origin URL   
-      ```
-    - 2) **New> Project from version control system**
-      <img src="https://user-images.githubusercontent.com/61168313/120948850-13631780-c77e-11eb-9c7f-857a569c0b25.png" width="880">
 
 
 [목차로](#목차 )
