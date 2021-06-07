@@ -48,7 +48,4 @@ ___
 ![NewfromVersionControlSystem](./이미지 있는 폴더/이미지이름.형식)
 
 
-![NewfromVersionControlSystem](./images/Users/SKTelecom/Pictures/newfromgithub.png)
-    file:///C:/Users/SKTelecom/Pictures/newfromgithub.png
-
 [맨 위로](#목차 )
