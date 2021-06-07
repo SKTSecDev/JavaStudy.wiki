@@ -48,7 +48,7 @@ ___
          $ git remote add origin URL   
       ```
     - **New> Project from version control system**
-      <img src="https://user-images.githubusercontent.com/61168313/120948850-13631780-c77e-11eb-9c7f-857a569c0b25.png" width="800"
+      <img src="https://user-images.githubusercontent.com/61168313/120948850-13631780-c77e-11eb-9c7f-857a569c0b25.png" width="800">
 
 
-[맨 위로](#목차 )
+[목차로](#목차 )
