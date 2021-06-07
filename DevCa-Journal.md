@@ -44,7 +44,7 @@ ___
       ```git
          $ git remote add origin URL   
       ```
-    - New> Project from version control system
+    - *New> Project from version control system*
       ![newfromgithub](https://user-images.githubusercontent.com/61168313/120948850-13631780-c77e-11eb-9c7f-857a569c0b25.png)
 
 
