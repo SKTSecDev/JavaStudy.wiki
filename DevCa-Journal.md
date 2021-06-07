@@ -36,4 +36,8 @@ ___
  - 사용법 : [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
  - 샘플 : [heading, paragraph, list, bold/italic, table, image, code, task lists](https://github.com/dream-ellie/markdown)
 
+# Github
+ - IntelliJ에서 연결하기
+    - local에서 만든 프로젝트를 github로 push하기 : 'git remote add origin URL'
+
 [맨 위로](#목차 )
