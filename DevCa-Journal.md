@@ -1,9 +1,14 @@
+# 목차 
+[1. Java](#자바 개요)
+[2. Markdown](#Markdown)
+
 # 개요
  - 개발 역량 확보의 시행착오를 기록함으로써 참여자들에게 노하우 정보와 간접 경험을 제공하고자 합니다. 
  - 페이지 제목의 약어 : DevCa Journal(Development Capability Journal)
  - 작성 툴 : Github Wiki(markdown) // 참고 : <a href="https://gist.github.com/ihoneymon/652be052a0727ad59601" rel="noopener">markdown 사용법 참조</a>
 # 개발 IDE 
  - Java 개발 : 일반적으로 [IntelliJ](https://www.jetbrains.com/ko-kr/idea/download/download-thanks.html?platform=windows&code=IIC) 를 많이 사용
+# 자바 개요
 # 자바에서 Package
  - 개념 : 클래스들의 구분 
  - 용도 : 라이브러리간의 구분(고유성)
