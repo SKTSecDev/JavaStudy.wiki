@@ -42,9 +42,10 @@ ___
    - local에서 만든 프로젝트를 github로 push하기 
 
       ```git
-         $ git remote add origin URL
+         $ git remote add origin URL   
       ```
-![newfromgithub](https://user-images.githubusercontent.com/61168313/120948850-13631780-c77e-11eb-9c7f-857a569c0b25.png)
+    - New from version control system
+      ![newfromgithub](https://user-images.githubusercontent.com/61168313/120948850-13631780-c77e-11eb-9c7f-857a569c0b25.png)
 
 
 [맨 위로](#목차 )
