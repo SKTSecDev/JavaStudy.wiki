@@ -38,8 +38,11 @@ ___
 
 # Github
  - IntelliJ에서 연결하기
+   - 
    - local에서 만든 프로젝트를 github로 push하기 
 
       `$ git remote add origin URL`
+
+   
 
 [맨 위로](#목차 )
