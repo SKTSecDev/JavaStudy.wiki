@@ -8,6 +8,7 @@ ___
 # 언어별 비교 
 <img width="880" alt="langcompare" src="https://user-images.githubusercontent.com/61168313/120980360-820d9880-c7b1-11eb-84f9-2ce7da7a3e15.png">
  - equal 문법 
+
 ___
 
 # Short circuit
