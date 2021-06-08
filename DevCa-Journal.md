@@ -27,6 +27,8 @@ ___
  - 사용법 영상(6분) [youtube](https://www.youtube.com/watch?v=kMEb_BzyUqk)
  - 사용법 : [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
  - 샘플 : [heading, paragraph, list, bold/italic, table, image, code, task lists](https://github.com/dream-ellie/markdown)
+ - vscode에서 사용하기 
+   ![image]<img src="https://user-images.githubusercontent.com/61168313/121269036-0ff49b00-c8fa-11eb-9322-399be5fb1736.png" width="880">
 
 # Github
  - IntelliJ에서 연결하기
