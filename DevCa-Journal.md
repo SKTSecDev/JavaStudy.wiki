@@ -18,8 +18,9 @@ ___
 ___
 
 # Short circuit
+- 개념 : - 빠르게 끝내기(앞선 연산에서 종료하고 뒷 연산까지 진행하지 않음)
 <img width="880" alt="shortcircuit" src="https://user-images.githubusercontent.com/61168313/120980580-b4b79100-c7b1-11eb-88ba-dfd948a140f0.png">
-  - 빠르게 끝내기(앞선 연산에서 종료하고 뒷 연산까지 진행하지 않음)
+  
 # final 변수 
 <img width="880" alt="logicalopr" src="https://user-images.githubusercontent.com/61168313/120980468-9baee000-c7b1-11eb-9a1a-38c64d36be87.png">
 
