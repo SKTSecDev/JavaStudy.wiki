@@ -10,7 +10,11 @@ ___
  - 페이지 제목의 약어 : DevCa Journal(Development Capability Journal)
  - 작성 툴 : Github Wiki(markdown)
 ___
-
+# 자바의 객체지향 특징
+- 다중 상속을 허용하지 않음 : 개발자 실수 방지를 위한 자바의 사상 
+- 부모의 private 필드와 메소드는 상속의 대상이 아님 : private으로 상속해 주지 않음
+- final은 상속 불가하며, 오버라이딩도 불가 : 말 그대로 최종이라 추가 변경 진행 불가
+- 
 # 언어별 비교 
 - 프로그래밍 언어별로 용법 확인 가능 
 <img width="880" alt="langcompare" src="https://user-images.githubusercontent.com/61168313/120980360-820d9880-c7b1-11eb-84f9-2ce7da7a3e15.png">
